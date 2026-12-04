@@ -1,0 +1,19 @@
+{
+ "falsework": {
+  "grade": "REAL",
+  "findings": 0,
+  "by_severity": {
+   "CRITICAL": 0,
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "files": 7
+ },
+ "keystone_repo_scan": {
+  "exit": 0,
+  "tail": [
+   "{\"at\": \"2026-12-04T14:09:55Z\", \"by_severity\": {}, \"files_scanned\": 7, \"findings\": [], \"root\": \"/root/cain-studio-platform/cain/retention_rsi\"}"
+  ]
+ }
+}

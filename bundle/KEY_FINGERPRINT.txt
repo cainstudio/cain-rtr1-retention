@@ -1,0 +1,2 @@
+key_id: RTR1-STUDY-KEY-2026-12-04
+public_key_sha256: 56aad4fe49359c3df93eedc4c23a5a6f82be19b46192d5fd8c049cdcf269b045

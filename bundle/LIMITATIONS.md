@@ -1,0 +1,6 @@
+- Constructed permutation substrate; this is not a customer workload.
+- Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.
+- One host; two committed salts; 192 paired worlds; no external reviewer, no third-party audit.
+- The measured object is which items a bounded library keeps, not a new search algorithm.
+- Capacity is counted in library items; storage and latency are not priced.
+- Level E is not established: no independent reproduction, no adversarial external evaluation, no multi-year soak.
